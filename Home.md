@@ -9,6 +9,7 @@ Lets begin,
 
 You could start with below steps.
 
+* Very first thing you should do is to make the [network](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Network-Configuration) ready for the setup.
 * Complete the [initial](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Initial-setup-for-DCOS) setup for all the three machines.
 * Configure the [boostrap](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-bootstrap-node) node
 * Configure the [master](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-master-node) node
