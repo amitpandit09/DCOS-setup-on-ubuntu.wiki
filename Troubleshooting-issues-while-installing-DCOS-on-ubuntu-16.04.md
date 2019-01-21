@@ -13,3 +13,8 @@ Follow the instructions provided on [this](https://stackoverflow.com/questions/2
 ## Case 3 : 
 
 If the installation script for DCOS fails, it will provide your the reason why it failed. It may be due to one the checks failed. Ensure you fix the respective check and try the installation again. In case it says, cannot install again as already installed. You can un install and then try again.
+
+## Case 4 : Check the below logs for issue/errors
+
+>> tail -f /var/log/syslog
+>> journalctl -xn
