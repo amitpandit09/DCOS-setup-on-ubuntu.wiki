@@ -90,4 +90,4 @@ Expected output of the installation.
 
 ![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/boostrapConfiguration.PNG)
 
-If you come across any issues you can check the troubleshooting page.
+If you come across any issues you can check the [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) page.
