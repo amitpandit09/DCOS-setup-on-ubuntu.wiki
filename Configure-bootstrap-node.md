@@ -56,7 +56,7 @@ resolvers:
 
 Basically, your file should be like below
 
-![bootstrapConfigYAML](https://github.com/amitpandit09/DCOS-setup-on-ubuntu.git)
+![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/boostrapconfig.PNG)
 
 Where, 
 
