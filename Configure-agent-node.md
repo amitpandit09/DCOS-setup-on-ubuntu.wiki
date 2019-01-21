@@ -8,7 +8,7 @@ Once you have completed with all the steps provided in [initial steps](https://g
 
 `>> curl -O http://<bootstrap-ip>:<your_port>/dcos_install.sh`
 
-Step 3 : Run the installation script
+## Step 3 : Run the installation script
 
 `>> sudo bash dcos_install.sh slave`
 
