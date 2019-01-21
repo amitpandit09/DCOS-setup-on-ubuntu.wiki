@@ -23,3 +23,5 @@ Validate like below if the changes are reflected.
 
 Similarly, this was for one node. You have to make sure you do the same network setup for other two nodes as well.
 Just change the IP address of the respective node.
+
+Once you have validated that you are able to ping in between the nodes using private node, you could proceed for [next](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-bootstrap-node) step.
