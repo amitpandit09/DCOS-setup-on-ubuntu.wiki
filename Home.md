@@ -15,7 +15,8 @@ You could start with below steps.
 
 * Once after above setup you could access the following things
 
-1.Monitor Exhibitor and wait for it to converge at http://<master-ip>:8181/exhibitor/v1/ui/index.html.
+1.Monitor Exhibitor and wait for it to converge at http://<master-ip>:8181/exhibitor/v1/ui/index.html
+
 2.Launch the DC/OS web interface at: http://<master-node-public-ip>/
 
 In case of issues, please do check the troubleshooting page.
