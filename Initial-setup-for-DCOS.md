@@ -66,4 +66,4 @@ Edit the above file using vim editor and add the below entry in the file
 
 The reason we are creating these soft links are because the dcos installation script have references to use these commands and they have been implemented keeping in mind other OS [ but not ubuntu ]
 
-> ## Alright ! If everything looks good, you are good to go for next step !
+> ## Alright ! If everything looks good, you are good to go for [next step](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-bootstrap-node) !
