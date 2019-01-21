@@ -38,14 +38,25 @@ This should give you the output as ip adress for respective interface.
 Put the below content in the file
 
 bootstrap_url: http://<bootstrap_ip>:80
+
 cluster_name: <cluster-name>
+
 exhibitor_storage_backend: static
+
 master_discovery: static
+
 ip_detect_public_filename: genconf/ip-detect
+
 master_list:
-- <master-private-ip-1>
+
+ - <master-private-ip-1>
+
 resolvers:
-- 8.8.8.8
+ - 8.8.8.8
+
+Basically, your file should be like below
+
+![bootstrapConfigYAML](https://github.com/amitpandit09/DCOS-setup-on-ubuntu.git)
 
 Where, 
 
