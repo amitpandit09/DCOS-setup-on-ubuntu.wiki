@@ -20,7 +20,7 @@ At this point if you come across below error in the output of above command some
 
 ******WARNING: No swap limit support******
 
-Then please follow Troubleshooting case to fix it.
+Then please follow [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) case to fix it.
 
 ## Step 3 : Install and enable NTP
 
