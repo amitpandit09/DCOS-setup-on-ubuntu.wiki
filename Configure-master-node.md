@@ -12,4 +12,8 @@ Once you have completed with all the steps provided in [initial steps](https://g
 
 `>> sudo bash dcos_install.sh master`
 
+Expected output of installation:
+
+![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/pass.PNG)
+
 Thats it. You are good with the master and you could take help of troubleshooting page incase of issues.
