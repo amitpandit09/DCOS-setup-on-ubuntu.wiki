@@ -10,4 +10,6 @@ Fix :
 
 Follow the instructions provided on [this](https://stackoverflow.com/questions/20239232/error-that-port-is-already-in-use) page.
 
-## Case 3 : If the installation script for DCOS fails, it will provide your the reason why it failed. It may be due to one the checks failed. Ensure you fix the respective check and try the installation again. In case it says, cannot install again as already installed. You can un install and then try again.
+## Case 3 : 
+
+If the installation script for DCOS fails, it will provide your the reason why it failed. It may be due to one the checks failed. Ensure you fix the respective check and try the installation again. In case it says, cannot install again as already installed. You can un install and then try again.
