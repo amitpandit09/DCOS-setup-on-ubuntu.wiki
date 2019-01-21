@@ -8,7 +8,7 @@ Follow the instructions provided on [this](http://www.databusters.eu/2017/03/01/
 
 Fix :
 
-Follow the instructions provided on [this](https://stackoverflow.com/questions/20239232/error-that-port-is-already-in-use) page.
+Follow the instructions provided on [this](https://stackoverflow.com/questions/20239232/error-that-port-is-already-in-use) page. If you find difficult to kill the process on port 53 due to zombie process of dns. Please check [this](https://www.chesnok.com/daily/2013/10/18/vpn-problems-and-ubuntu-killing-off-the-dnsmasq-zombie/) document to kill the process
 
 ## Case 3 : 
 
