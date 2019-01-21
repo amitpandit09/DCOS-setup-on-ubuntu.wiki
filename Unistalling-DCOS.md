@@ -16,4 +16,5 @@
 
 Kill all the process associated with dcos
 
+## Alright ! You are good now to try with the installation again if you want.
 
