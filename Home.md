@@ -12,4 +12,12 @@ You could start with below steps.
 * Complete the [initial](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Initial-setup-for-DCOS) setup for all the three machines.
 * Configure the [boostrap](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-bootstrap-node) node
 * Configure the [master](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-master-node) node
+
+* Once after above setup you could access the following things
+
+1.Monitor Exhibitor and wait for it to converge at http://<master-ip>:8181/exhibitor/v1/ui/index.html.
+2.Launch the DC/OS web interface at: http://<master-node-public-ip>/
+
+In case of issues, please do check the troubleshooting page.
+
 * Configure the [agent](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-agent-node) node
