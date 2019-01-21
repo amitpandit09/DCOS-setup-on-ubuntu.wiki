@@ -16,4 +16,4 @@ Expected output of installation:
 
 ![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/pass.PNG)
 
-Thats it. You are good with the master and you could take help of troubleshooting page incase of issues.
+Thats it. You are good with the master and you could take help of [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) page incase of issues.
