@@ -14,6 +14,10 @@ Step 2 : Create two files under /genconf directory
 
 `>> touch config.yaml`
 
+Example directory structure is below
+
+![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/directoryStructure.PNG)
+
 ## Step 2 : Configure ip-detect file
 
 Put below content in the file
@@ -22,6 +26,10 @@ Put below content in the file
 set -o nounset -o errexit
 export PATH=/usr/sbin:/usr/bin:$PATH
 echo $(ip addr show eth0 | grep -Eo '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | head -1)
+
+Sample file is below
+
+![](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/blob/master/ip-detectfile.PNG)
 
 Note : Now the above content has a interface name as "eth0" . So this will change according to your virtual machine. You can find out using "ifconfig" command what you have to put here. Just only this interface name will change. 
 
