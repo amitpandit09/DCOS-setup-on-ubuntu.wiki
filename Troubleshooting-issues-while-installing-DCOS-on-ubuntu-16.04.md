@@ -17,4 +17,5 @@ If the installation script for DCOS fails, it will provide your the reason why i
 ## Case 4 : Check the below logs for issue/errors
 
 >> tail -f /var/log/syslog
+
 >> journalctl -xn
