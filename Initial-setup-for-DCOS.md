@@ -50,7 +50,11 @@ Edit the above file using vim editor and add the below entry in the file
 
 %wheel ALL=(ALL) NOPASSWD: ALL
 
-## Step 6 : Creating below soft links. Just run the below commands.
+## Step 6 : Configure below environment variable.
+
+`>> localectl set-locale LANG=en_US.utf8`
+
+## Step 7 : Creating below soft links. Just run the below commands.
 
 `>> ln -sf /bin/mkdir /usr/local/bin/mkdir`
 
