@@ -40,7 +40,17 @@ Step 4 : Installing required packages
 
 `>> apt-get install ipset -y`
 
-## Step 5 : Creating below soft links. Just run the below commands.
+## Step 5 : Disable sudo password prompts
+
+`>> cd /etc`
+
+`>> chmod 755 sudoers`
+
+Edit the above file using vim editor and add the below entry in the file
+
+%wheel ALL=(ALL) NOPASSWD: ALL
+
+## Step 6 : Creating below soft links. Just run the below commands.
 
 `>> ln -sf /bin/mkdir /usr/local/bin/mkdir`
 
