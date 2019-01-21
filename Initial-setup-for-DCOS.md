@@ -52,4 +52,4 @@ Step 4 : Installing required packages
 
 The reason we are creating these soft links are because the dcos installation script have references to use these commands and they have been implemented keeping in mind other OS [ but not ubuntu ]
 
-> ## Alright ! You are good to go for next step !
+> ## Alright ! If everything looks good, you are good to go for next step !
