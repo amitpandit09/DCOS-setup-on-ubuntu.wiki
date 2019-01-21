@@ -12,4 +12,4 @@ Once you have completed with all the steps provided in [initial steps](https://g
 
 `>> sudo bash dcos_install.sh slave`
 
-You should be all set with the agent node and check [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04)page in case of issues.
+You should be all set with the agent node and check [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) page in case of issues.
