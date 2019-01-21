@@ -67,4 +67,4 @@ For the install script to work, you must have created genconf/config.yaml and ge
 
 `>> sudo docker run -d -p <your-port>:80 -v $PWD/genconf/serve:/usr/share/nginx/html:ro nginx`
 
-If you come across any issues you can chech the troubleshooting page.
+If you come across any issues you can check the troubleshooting page.
