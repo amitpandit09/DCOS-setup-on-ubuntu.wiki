@@ -19,6 +19,6 @@ You could start with below steps.
 
 2.Launch the DC/OS web interface at: http://<master-node-public-ip>/
 
-In case of issues, please do check the troubleshooting page.
+In case of issues, please do check the [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) page.
 
 * Configure the [agent](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-agent-node) node
