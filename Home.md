@@ -23,3 +23,5 @@ You could start with below steps.
 In case of issues, please do check the [troubleshooting](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Troubleshooting-issues-while-installing-DCOS-on-ubuntu-16.04) page.
 
 * Configure the [agent](https://github.com/amitpandit09/DCOS-setup-on-ubuntu/wiki/Configure-agent-node) node
+
+Issue raised in JIRA with mesos team - > https://jira.mesosphere.com/browse/DCOS_OSS-4715
